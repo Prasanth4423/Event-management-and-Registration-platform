@@ -5,6 +5,9 @@ public landing page for each event, collect registrations, and manage
 everything from a dashboard. All registrations are free — no payment gateway.
 
 
+**Demo video:** https://youtu.be/9FANMrOSgFM
+
+
 
 ## Quick start
 
