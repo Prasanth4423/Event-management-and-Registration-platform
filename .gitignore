@@ -1,0 +1,17 @@
+# Python / Django
+.venv/
+__pycache__/
+*.pyc
+media/
+.env
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
